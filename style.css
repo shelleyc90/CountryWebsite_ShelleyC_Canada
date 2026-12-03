@@ -38,27 +38,21 @@ nav a:hover{
 
 .main{
   font-size:20px;
-  text-align:center;
   color:red;
   background-color:antiquewhite;
 }
 
-  #left{
-    flex:1;
-    
-  }
+#left{
+  flex:1;
+  padding:0;
+  text-align:center;
+}
 
-  #right{
-    flex:2;
-    text-align:center;
-    
-  }
-
-
-
-
-
-
+#right{
+  flex:3;
+  padding:20px;
+  text-align:center;
+}
 
 
 
