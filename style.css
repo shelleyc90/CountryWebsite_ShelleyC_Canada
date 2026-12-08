@@ -13,8 +13,8 @@ nav{
 }
 
 nav a{
-  font-size:20px;
   flex:1;
+  font-size:20px;
   color:red;
   text-align:center;
   text-decoration:none;
@@ -44,7 +44,6 @@ nav a:hover{
 
 #left{
   flex:1;
-  padding:0;
   text-align:center;
 }
 
@@ -53,6 +52,3 @@ nav a:hover{
   padding:20px;
   text-align:center;
 }
-
-
-
