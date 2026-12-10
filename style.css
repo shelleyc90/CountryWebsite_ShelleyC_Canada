@@ -23,7 +23,7 @@ nav a{
 }
 
 nav a:hover{
-  border-bottom: 2px solid rgb(193, 158, 136);
+  border-bottom: 2px solid rgb(144, 82, 44);
 }
 
 #banner, .footer{
@@ -33,13 +33,25 @@ nav a:hover{
   justify-content:center;
   font-size:50px;
   border-radius: 5px;
-  border:2px solid rgb(193, 158, 136);
+  border:3px solid rgb(193, 158, 136);
 }
 
 .main{
+  border-radius: 5px;
   font-size:20px;
   color:red;
-  background-color:antiquewhite;
+  border:2px solid rgb(234, 112, 112);
+}
+
+.main img{
+  width:500px;
+  height:auto;
+  border-radius:10px;
+}
+
+h2{
+  margin-top:0;
+  margin-bottom: 0;
 }
 
 #left{
