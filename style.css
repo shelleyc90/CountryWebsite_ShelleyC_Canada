@@ -44,8 +44,9 @@ nav a:hover{
 }
 
 .main img{
-  width:550px;
+  width:560px;
   height:350px;
+  margin:15px;
   border-radius:10px;
   border:25px solid #fff496
 }
@@ -54,7 +55,6 @@ nav a:hover{
 #left{
   flex:1;
   text-align:center;
-
 
 }
 
@@ -65,4 +65,10 @@ nav a:hover{
 
 .h{
   background-color:white;
+}
+
+.main p{
+  background-color:white;
+  padding:10px;
+
 }
