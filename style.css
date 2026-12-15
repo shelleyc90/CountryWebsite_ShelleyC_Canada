@@ -40,7 +40,7 @@ nav a:hover{
   border-radius: 5px;
   font-size:20px;
   color:red;
-  border:2px solid rgb(231, 93, 93);
+  border:2px solid rgb(193, 158, 136);
 }
 
 .main img{
@@ -55,12 +55,13 @@ nav a:hover{
 #left{
   flex:1;
   text-align:center;
-
 }
 
 #right{
   flex:1;
   text-align:center;
+  background-color:white;
+  border-radius:40px;
 }
 
 .h{
@@ -68,7 +69,5 @@ nav a:hover{
 }
 
 .main p{
-  background-color:white;
-  padding:10px;
-
+  padding:15px;
 }
