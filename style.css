@@ -39,7 +39,8 @@ nav a:hover{
 .main{
   font-size:20px;
   color:red;
-  border:2px solid rgb(193, 158, 136);
+  border:3px solid rgb(193, 158, 136);
+  border-radius:5px;
 }
 
 .main img{
